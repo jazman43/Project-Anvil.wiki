@@ -58,40 +58,72 @@ Dependencies: P1.3, P1.4
 
 ---
 ### Milestone 1: Vertical Slice Complete - 
+
 Goal: A playable demo proving the core gameplay loop is functional and fun.
+
 Phase 2: Core Systems Production
 (Estimated Duration: 16 Weeks)
+
 - Task P2.1: Resource & Economy Backend
+
 Description: Build the full system for tracking, storing, and transporting resources (Stockpiles, Haulers).
+
 Starts: 
+
 Ends: 
+
 Dependencies: M1
+
 ---
 - Task P2.2: Save/Load System (Backend)
+
 Description: Implement the technical backend for serializing and deserializing the game state.
+
 Starts: 
+
 Ends: 
+
 Dependencies: M1
+
 ---
 - Task P2.3: Technology Tree System
+
 Description: Develop the UI and backend for the research system and the five tech branches.
+
 Starts: 
+
 Ends: 
+
 Dependencies: P2.1
+
 ---
 - Task P2.4: Basic Combat System
+
 Description: Implement basic third-person combat (player attack) and a simple enemy AI.
+
 Starts: 
+
 Ends:
+
 Dependencies: P1.1
+
 ---
 ### Milestone 2: Core Systems Playable - 
+
 Goal: A playable build with a functioning economy, progression, and basic combat.
+
 Phase 3: Content & Feature Expansion
+
 (This is an ongoing, long-term phase. These are initial goals.)
+
 Task P3.1: Faction & Diplomacy System
+
 Task P3.2: Challenges & Events System
+
 Task P3.3: Tactical Combat Mode (Advanced)
+
 Task P3.4: World Map Table & Exploration
+
 Task P3.5: Art Asset Production (Characters, Buildings, Environments)
+
 Task P3.6: Audio Production (Music & SFX)
