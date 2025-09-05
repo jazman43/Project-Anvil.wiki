@@ -1,12 +1,15 @@
 ## Gantt Chart / Project Roadmap
 This is a high-level roadmap to guide your development.
+
 Start Date: 18th September 2025
 ---
 ### Phase 1: Pre-Production & Prototyping (The Vertical Slice)
 (Estimated Duration: 6 Weeks)
 * Task P1.1: Basic Player Controller
 Description: Implement third-person character movement (run, jump) and camera controls in a test environment.
+
 Starts:
+
 Ends:
 ---
 * Task P1.2: Basic Interaction System
