@@ -6,6 +6,7 @@ Start Date: 18th September 2025
 ### Phase 1: Pre-Production & Prototyping (The Vertical Slice)
 (Estimated Duration: 6 Weeks)
 * Task P1.1: Basic Player Controller
+
 Description: Implement third-person character movement (run, jump) and camera controls in a test environment.
 
 Starts:
@@ -24,6 +25,7 @@ Dependencies: P1.1
 
 ---
 * Task P1.3: Basic Citizen AI & State Machine
+
 Description: Create a single NPC that can switch states (e.g., from 'Idle' to 'Builder') upon interaction.
 
 Starts: 
@@ -34,16 +36,26 @@ Dependencies: P1.2
 
 ---
 - Task P1.4: Top-Down Build Mode
+
 Description: Develop the camera transition to top-down and a basic UI to place one type of building. This is the key technical challenge.
+
 Starts: 
+
 Ends: 
+
 Dependencies: P1.1
+
 ---
 - Task P1.5: Closing the Loop (AI Tasking)
+
 Description: Connect the systems: placing a building in build mode sends a task to the 'Builder' NPC, who then moves to the site.
+
 Starts: 
+
 Ends: 
+
 Dependencies: P1.3, P1.4
+
 ---
 ### Milestone 1: Vertical Slice Complete - 
 Goal: A playable demo proving the core gameplay loop is functional and fun.
