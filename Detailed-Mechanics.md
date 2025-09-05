@@ -1,17 +1,17 @@
-3. Detailed Mechanics
+## 3. Detailed Mechanics
 ---
-3.1. Hybrid Player Control:
+### 3.1. Hybrid Player Control:
  - Third-Person Mode: The default view for direct character control, exploration, and combat.
  - Tactical Combat Mode: A pausable, top-down tactical view for issuing complex orders to allied soldiers during battle.
  - Top-Down Build Mode: A pausable, top-down view for city planning, triggered by interacting with a Builder citizen.
-3.2. Citizen & Role Management:
+### 3.2. Citizen & Role Management:
  - Citizens are assigned roles (e.g., Builder, Miner, Scholar, Soldier, Hauler) via direct dialogue.
  - Most roles require specific buildings to be functional.
  - Dwarven Agriculture: Farming occurs in large caverns illuminated by a magical "Sun Stone," allowing for the cultivation of unique flora and fauna.
-3.3. Grand Strategy Tables:
+### 3.3. Grand Strategy Tables:
  - City Management Table: A centralized UI for managing internal city affairs: production queues, job assignments, and resource overviews.
  - World Map Table: A grand strategy map for managing external affairs: exploration, diplomacy, and military campaigns.
-3.4. Resource & Inventory Management:
+### 3.4. Resource & Inventory Management:
  - Logistics Model: Production buildings have small local storage, requiring Haulers to move goods to centralized Stockpiles. Inspired by Tropico.
  - Player Inventory: The player character has a separate, limited personal inventory.
 3.5. Technology Tree:
