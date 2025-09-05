@@ -11,18 +11,27 @@ Description: Implement third-person character movement (run, jump) and camera co
 Starts:
 
 Ends:
+
 ---
 * Task P1.2: Basic Interaction System
 Description: Create a system for the player to trigger an "interact" event on other objects.
+
 Starts: 
+
 Ends: 
+
 Dependencies: P1.1
+
 ---
 * Task P1.3: Basic Citizen AI & State Machine
 Description: Create a single NPC that can switch states (e.g., from 'Idle' to 'Builder') upon interaction.
+
 Starts: 
+
 Ends: 
+
 Dependencies: P1.2
+
 ---
 - Task P1.4: Top-Down Build Mode
 Description: Develop the camera transition to top-down and a basic UI to place one type of building. This is the key technical challenge.
